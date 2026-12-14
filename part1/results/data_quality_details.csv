@@ -1,0 +1,480 @@
+﻿issue,source_record,shipment_id,detail
+Courier alias,2,SHP-100640,'Parcelo B.V.' -> Parcelo
+Courier alias,6,SHP-100808,'Parcelo B.V.' -> Parcelo
+Courier alias,10,SHP-100994,'royallink' -> RoyalLink
+Missing delivered_at,11,SHP-100495,''
+Delivered without delivery timestamp,11,SHP-100495,Cannot determine delivery outcome against SLA
+Missing delivered_at,15,SHP-100062,''
+Cancelled with shipping timestamp,15,SHP-100062,Shipping recorded before/alongside cancellation; exclude cancellation
+Missing delivered_at,16,SHP-100791,''
+Mixed date formats,18,SHP-101088,delivered_at parsed explicitly as day/month/year
+Delivery in a later month,19,SHP-101034,Retain under shipping month
+Courier alias,25,SHP-100980,'Nordpost' -> NordPost
+Courier alias,34,SHP-101146,'royallink' -> RoyalLink
+Courier alias,37,SHP-101047,'royallink' -> RoyalLink
+Delivery in a later month,37,SHP-101047,Retain under shipping month
+Courier alias,43,SHP-100630,'Parcelo B.V.' -> Parcelo
+Missing shipped_at,47,SHP-100511,''
+Missing delivered_at,50,SHP-100815,''
+Delivery in a later month,53,SHP-100947,Retain under shipping month
+Courier alias,57,SHP-100341,'SWIFTSHIP' -> SwiftShip
+Delivery in a later month,59,SHP-100998,Retain under shipping month
+Delivery in a later month,61,SHP-100226,Retain under shipping month
+Missing shipped_at,67,SHP-100812,''
+Delivery before shipping,68,SHP-100930,Negative elapsed transit time; no timezone information
+Mixed date formats,70,SHP-100178,delivered_at parsed explicitly as day/month/year
+Courier alias,73,SHP-101039,'royallink' -> RoyalLink
+Delivery in a later month,88,SHP-101228,Retain under shipping month
+Delivery in a later month,90,SHP-100359,Retain under shipping month
+Delivery in a later month,92,SHP-100485,Retain under shipping month
+Courier alias,93,SHP-101074,'royallink' -> RoyalLink
+Courier alias,94,SHP-100983,'Royal Link' -> RoyalLink
+Courier alias,99,SHP-100573,'parcelo' -> Parcelo
+Mixed date formats,105,SHP-100215,delivered_at parsed explicitly as day/month/year
+Missing delivered_at,109,SHP-100305,''
+Delivery in a later month,110,SHP-100188,Retain under shipping month
+Mixed date formats,113,SHP-100150,delivered_at parsed explicitly as day/month/year
+Delivery in a later month,115,SHP-100613,Retain under shipping month
+Courier alias,119,SHP-100480,'Parcelo B.V.' -> Parcelo
+Missing delivered_at,122,SHP-100881,''
+Cancelled with shipping timestamp,122,SHP-100881,Shipping recorded before/alongside cancellation; exclude cancellation
+Delivery in a later month,125,SHP-100552,Retain under shipping month
+Courier alias,130,SHP-100710,'Parcelo B.V.' -> Parcelo
+Delivery in a later month,131,SHP-100281,Retain under shipping month
+Delivery in a later month,132,SHP-100859,Retain under shipping month
+Delivery in a later month,133,SHP-101153,Retain under shipping month
+Delivery in a later month,134,SHP-100684,Retain under shipping month
+Delivery in a later month,136,SHP-101078,Retain under shipping month
+Delivery in a later month,138,SHP-101087,Retain under shipping month
+Courier alias,140,SHP-100755,'parcelo' -> Parcelo
+Missing delivered_at,140,SHP-100755,''
+Delivered without delivery timestamp,140,SHP-100755,Cannot determine delivery outcome against SLA
+Missing delivered_at,141,SHP-100871,''
+Missing delivered_at,143,SHP-100330,''
+Mixed date formats,144,SHP-100291,delivered_at parsed explicitly as day/month/year
+Missing delivered_at,147,SHP-100086,''
+Missing delivered_at,149,SHP-101200,''
+Mixed date formats,153,SHP-100394,delivered_at parsed explicitly as day/month/year
+Delivery in a later month,153,SHP-100394,Retain under shipping month
+Delivery in a later month,154,SHP-100722,Retain under shipping month
+Courier alias,156,SHP-100962,'Nordpost' -> NordPost
+Missing delivered_at,156,SHP-100962,''
+Courier alias,157,SHP-100484,' Parcelo' -> Parcelo
+Missing delivered_at,160,SHP-100349,''
+Delivery in a later month,165,SHP-100302,Retain under shipping month
+Mixed date formats,166,SHP-100324,delivered_at parsed explicitly as day/month/year
+Delivery in a later month,170,SHP-100837,Retain under shipping month
+Mixed date formats,175,SHP-100067,delivered_at parsed explicitly as day/month/year
+Courier alias,184,SHP-100209,'SwiftShip ' -> SwiftShip
+Missing delivered_at,191,SHP-100973,''
+Delivery in a later month,194,SHP-100131,Retain under shipping month
+Missing delivered_at,198,SHP-100765,''
+Missing delivered_at,200,SHP-100591,''
+Cancelled with shipping timestamp,200,SHP-100591,Shipping recorded before/alongside cancellation; exclude cancellation
+Missing shipped_at,201,SHP-100863,''
+Missing delivered_at,201,SHP-100863,''
+Courier alias,203,SHP-100113,'SWIFTSHIP' -> SwiftShip
+Missing delivered_at,204,SHP-100506,''
+Cancelled with shipping timestamp,204,SHP-100506,Shipping recorded before/alongside cancellation; exclude cancellation
+Missing shipped_at,207,SHP-100646,''
+Missing delivered_at,207,SHP-100646,''
+Mixed date formats,211,SHP-100194,delivered_at parsed explicitly as day/month/year
+Delivery in a later month,211,SHP-100194,Retain under shipping month
+Courier alias,214,SHP-100926,'Nordpost' -> NordPost
+Missing delivered_at,217,SHP-100101,''
+Missing delivered_at,218,SHP-100316,''
+Cancelled with shipping timestamp,218,SHP-100316,Shipping recorded before/alongside cancellation; exclude cancellation
+Delivery before shipping,222,SHP-100456,Negative elapsed transit time; no timezone information
+Missing delivered_at,224,SHP-100678,''
+Cancelled with shipping timestamp,224,SHP-100678,Shipping recorded before/alongside cancellation; exclude cancellation
+Mixed date formats,225,SHP-100410,delivered_at parsed explicitly as day/month/year
+Courier alias,228,SHP-100351,'SwiftShip ' -> SwiftShip
+Missing shipped_at,229,SHP-100268,''
+Missing delivered_at,229,SHP-100268,''
+Courier alias,231,SHP-100195,'SWIFTSHIP' -> SwiftShip
+Missing shipped_at,231,SHP-100195,''
+Missing delivered_at,231,SHP-100195,''
+Courier alias,232,SHP-100896,'NORDPOST' -> NordPost
+Delivery in a later month,239,SHP-100813,Retain under shipping month
+Courier alias,243,SHP-100880,'Nordpost' -> NordPost
+Missing delivered_at,247,SHP-101229,''
+Missing shipped_at,255,SHP-101207,''
+Delivery in a later month,257,SHP-101176,Retain under shipping month
+Missing shipped_at,259,SHP-101002,''
+Missing delivered_at,259,SHP-101002,''
+Courier alias,262,SHP-100140,'SwiftShip ' -> SwiftShip
+Delivery in a later month,263,SHP-100661,Retain under shipping month
+Delivery in a later month,266,SHP-101070,Retain under shipping month
+Missing delivered_at,270,SHP-101199,''
+Delivery in a later month,290,SHP-100509,Retain under shipping month
+Delivery in a later month,291,SHP-100996,Retain under shipping month
+Courier alias,297,SHP-100010,'SwiftShip ' -> SwiftShip
+Delivery in a later month,297,SHP-100010,Retain under shipping month
+Missing delivered_at,299,SHP-100972,''
+Delivery in a later month,304,SHP-101057,Retain under shipping month
+Missing delivered_at,305,SHP-100724,''
+Courier alias,314,SHP-100473,' Parcelo' -> Parcelo
+Missing delivered_at,315,SHP-100902,''
+Cancelled with shipping timestamp,315,SHP-100902,Shipping recorded before/alongside cancellation; exclude cancellation
+Mixed date formats,316,SHP-100294,delivered_at parsed explicitly as day/month/year
+Missing delivered_at,336,SHP-100818,''
+Missing delivered_at,343,SHP-100910,''
+Delivered without delivery timestamp,343,SHP-100910,Cannot determine delivery outcome against SLA
+Courier alias,349,SHP-100851,'Nordpost' -> NordPost
+Delivery in a later month,351,SHP-100285,Retain under shipping month
+Courier alias,362,SHP-101215,'Royal Link' -> RoyalLink
+Courier alias,364,SHP-100775,'parcelo' -> Parcelo
+Mixed date formats,368,SHP-100434,delivered_at parsed explicitly as day/month/year
+Missing delivered_at,371,SHP-100967,''
+Mixed date formats,381,SHP-101038,delivered_at parsed explicitly as day/month/year
+Courier alias,382,SHP-100142,'SWIFTSHIP' -> SwiftShip
+Delivery in a later month,390,SHP-100588,Retain under shipping month
+Missing delivered_at,399,SHP-100860,''
+Cancelled with shipping timestamp,399,SHP-100860,Shipping recorded before/alongside cancellation; exclude cancellation
+Delivery in a later month,401,SHP-100644,Retain under shipping month
+Delivery in a later month,403,SHP-101192,Retain under shipping month
+Courier alias,412,SHP-101083,'Royal Link' -> RoyalLink
+Delivery in a later month,412,SHP-101083,Retain under shipping month
+Missing delivered_at,427,SHP-100768,''
+Delivery in a later month,428,SHP-100433,Retain under shipping month
+Missing shipped_at,430,SHP-101044,''
+Missing delivered_at,430,SHP-101044,''
+Delivery in a later month,438,SHP-100496,Retain under shipping month
+Delivery in a later month,440,SHP-100371,Retain under shipping month
+Missing delivered_at,445,SHP-100957,''
+Delivery in a later month,446,SHP-100720,Retain under shipping month
+Delivery in a later month,448,SHP-101031,Retain under shipping month
+Missing shipped_at,450,SHP-100352,''
+Missing delivered_at,450,SHP-100352,''
+Courier alias,452,SHP-100579,'Parcelo B.V.' -> Parcelo
+Missing delivered_at,453,SHP-100746,''
+Delivery in a later month,456,SHP-100166,Retain under shipping month
+Delivery in a later month,457,SHP-101013,Retain under shipping month
+Courier alias,460,SHP-100744,'Parcelo B.V.' -> Parcelo
+Courier alias,462,SHP-101004,'royallink' -> RoyalLink
+Mixed date formats,463,SHP-101224,delivered_at parsed explicitly as day/month/year
+Delivery in a later month,464,SHP-100510,Retain under shipping month
+Missing delivered_at,475,SHP-100774,''
+Delivery in a later month,480,SHP-100191,Retain under shipping month
+Courier alias,484,SHP-101071,'royallink' -> RoyalLink
+Courier alias,494,SHP-100019,'SWIFTSHIP' -> SwiftShip
+Delivery in a later month,497,SHP-100516,Retain under shipping month
+Delivery before shipping,499,SHP-100122,Negative elapsed transit time; no timezone information
+Courier alias,502,SHP-100542,' Parcelo' -> Parcelo
+Delivery in a later month,504,SHP-100651,Retain under shipping month
+Delivery in a later month,506,SHP-100995,Retain under shipping month
+Missing delivered_at,507,SHP-100303,''
+Missing shipped_at,509,SHP-100476,''
+Mixed date formats,510,SHP-100412,delivered_at parsed explicitly as day/month/year
+Delivery in a later month,511,SHP-100882,Retain under shipping month
+Delivery before shipping,514,SHP-100890,Negative elapsed transit time; no timezone information
+Missing shipped_at,519,SHP-100920,''
+Delivery in a later month,523,SHP-100715,Retain under shipping month
+Mixed date formats,525,SHP-100850,delivered_at parsed explicitly as day/month/year
+Delivery in a later month,526,SHP-100645,Retain under shipping month
+Missing delivered_at,528,SHP-100779,''
+Missing delivered_at,532,SHP-100822,''
+Cancelled with shipping timestamp,532,SHP-100822,Shipping recorded before/alongside cancellation; exclude cancellation
+Courier alias,537,SHP-100421,' Parcelo' -> Parcelo
+Delivery in a later month,538,SHP-100425,Retain under shipping month
+Courier alias,539,SHP-100296,'SWIFTSHIP' -> SwiftShip
+Courier alias,542,SHP-101028,'Royal Link' -> RoyalLink
+Mixed date formats,547,SHP-100583,delivered_at parsed explicitly as day/month/year
+Courier alias,549,SHP-100817,'Parcelo B.V.' -> Parcelo
+Mixed date formats,550,SHP-101107,delivered_at parsed explicitly as day/month/year
+Missing delivered_at,552,SHP-101012,''
+Delivered without delivery timestamp,552,SHP-101012,Cannot determine delivery outcome against SLA
+Courier alias,553,SHP-100858,'Nordpost' -> NordPost
+Courier alias,556,SHP-100784,' Parcelo' -> Parcelo
+Mixed date formats,556,SHP-100784,delivered_at parsed explicitly as day/month/year
+Courier alias,557,SHP-100319,'SWIFTSHIP' -> SwiftShip
+Courier alias,559,SHP-100965,'Nordpost' -> NordPost
+Courier alias,560,SHP-101059,'Royal Link' -> RoyalLink
+Missing delivered_at,560,SHP-101059,''
+Delivered without delivery timestamp,560,SHP-101059,Cannot determine delivery outcome against SLA
+Delivery in a later month,562,SHP-100673,Retain under shipping month
+Delivery in a later month,564,SHP-101174,Retain under shipping month
+Courier alias,566,SHP-101079,'Royal Link' -> RoyalLink
+Courier alias,578,SHP-100380,' Parcelo' -> Parcelo
+Missing shipped_at,579,SHP-100592,''
+Missing delivered_at,579,SHP-100592,''
+Courier alias,595,SHP-100353,'SWIFTSHIP' -> SwiftShip
+Missing shipped_at,596,SHP-100969,''
+Missing delivered_at,596,SHP-100969,''
+Missing delivered_at,597,SHP-100345,''
+Cancelled with shipping timestamp,597,SHP-100345,Shipping recorded before/alongside cancellation; exclude cancellation
+Missing delivered_at,604,SHP-101084,''
+Delivered without delivery timestamp,604,SHP-101084,Cannot determine delivery outcome against SLA
+Courier alias,607,SHP-100906,'Nordpost' -> NordPost
+Courier alias,611,SHP-101017,'royallink' -> RoyalLink
+Missing delivered_at,613,SHP-100981,''
+Courier alias,615,SHP-100064,'swiftship' -> SwiftShip
+Delivery before shipping,617,SHP-100213,Negative elapsed transit time; no timezone information
+Courier alias,622,SHP-100749,' Parcelo' -> Parcelo
+Delivery in a later month,622,SHP-100749,Retain under shipping month
+Courier alias,624,SHP-100227,'SwiftShip ' -> SwiftShip
+Delivery in a later month,624,SHP-100227,Retain under shipping month
+Courier alias,626,SHP-100299,'swiftship' -> SwiftShip
+Missing delivered_at,629,SHP-100762,''
+Missing delivered_at,632,SHP-100773,''
+Missing delivered_at,637,SHP-100781,''
+Courier alias,639,SHP-100783,'parcelo' -> Parcelo
+Courier alias,643,SHP-100978,'Nordpost' -> NordPost
+Missing shipped_at,643,SHP-100978,''
+Delivery in a later month,645,SHP-100073,Retain under shipping month
+Delivery in a later month,648,SHP-100188,Retain under shipping month
+Delivery in a later month,649,SHP-100063,Retain under shipping month
+Missing delivered_at,650,SHP-101041,''
+Cancelled with shipping timestamp,650,SHP-101041,Shipping recorded before/alongside cancellation; exclude cancellation
+Courier alias,652,SHP-100963,'Nordpost' -> NordPost
+Missing delivered_at,658,SHP-100809,''
+Missing delivered_at,665,SHP-100727,''
+Missing delivered_at,669,SHP-100375,''
+Cancelled with shipping timestamp,669,SHP-100375,Shipping recorded before/alongside cancellation; exclude cancellation
+Missing delivered_at,670,SHP-100061,''
+Cancelled with shipping timestamp,670,SHP-100061,Shipping recorded before/alongside cancellation; exclude cancellation
+Missing delivered_at,673,SHP-100766,''
+Courier alias,675,SHP-100347,'SwiftShip ' -> SwiftShip
+Delivery in a later month,677,SHP-100970,Retain under shipping month
+Delivery in a later month,680,SHP-100933,Retain under shipping month
+Delivery in a later month,694,SHP-100109,Retain under shipping month
+Mixed date formats,697,SHP-101212,delivered_at parsed explicitly as day/month/year
+Mixed date formats,701,SHP-100263,delivered_at parsed explicitly as day/month/year
+Delivery in a later month,709,SHP-100318,Retain under shipping month
+Courier alias,716,SHP-100652,' Parcelo' -> Parcelo
+Delivery in a later month,723,SHP-100040,Retain under shipping month
+Missing delivered_at,724,SHP-100789,''
+Missing delivered_at,728,SHP-100119,''
+Delivered without delivery timestamp,728,SHP-100119,Cannot determine delivery outcome against SLA
+Courier alias,729,SHP-100421,' Parcelo' -> Parcelo
+Mixed date formats,731,SHP-100143,delivered_at parsed explicitly as day/month/year
+Courier alias,736,SHP-101101,'Royal Link' -> RoyalLink
+Mixed date formats,738,SHP-100705,delivered_at parsed explicitly as day/month/year
+Delivery in a later month,739,SHP-100723,Retain under shipping month
+Missing delivered_at,742,SHP-100364,''
+Cancelled with shipping timestamp,742,SHP-100364,Shipping recorded before/alongside cancellation; exclude cancellation
+Delivery in a later month,743,SHP-100048,Retain under shipping month
+Delivery in a later month,755,SHP-100154,Retain under shipping month
+Courier alias,759,SHP-101188,'royallink' -> RoyalLink
+Delivery in a later month,763,SHP-100688,Retain under shipping month
+Missing shipped_at,766,SHP-100471,''
+Missing delivered_at,766,SHP-100471,''
+Missing shipped_at,768,SHP-100567,''
+Missing delivered_at,768,SHP-100567,''
+Missing delivered_at,775,SHP-100311,''
+Missing delivered_at,785,SHP-100780,''
+Courier alias,786,SHP-100277,'SWIFTSHIP' -> SwiftShip
+Missing delivered_at,787,SHP-100263,''
+Delivery in a later month,789,SHP-100472,Retain under shipping month
+Courier alias,794,SHP-100152,'SwiftShip ' -> SwiftShip
+Missing shipped_at,794,SHP-100152,''
+Missing delivered_at,794,SHP-100152,''
+Delivery in a later month,795,SHP-101121,Retain under shipping month
+Missing delivered_at,802,SHP-100616,''
+Mixed date formats,803,SHP-101019,delivered_at parsed explicitly as day/month/year
+Missing delivered_at,810,SHP-100306,''
+Courier alias,812,SHP-100088,'swiftship' -> SwiftShip
+Delivery in a later month,812,SHP-100088,Retain under shipping month
+Courier alias,813,SHP-101120,'royallink' -> RoyalLink
+Missing delivered_at,814,SHP-100690,''
+Delivered without delivery timestamp,814,SHP-100690,Cannot determine delivery outcome against SLA
+Courier alias,815,SHP-100686,'parcelo' -> Parcelo
+Mixed date formats,815,SHP-100686,delivered_at parsed explicitly as day/month/year
+Mixed date formats,816,SHP-100428,delivered_at parsed explicitly as day/month/year
+Delivery in a later month,819,SHP-100915,Retain under shipping month
+Missing delivered_at,822,SHP-100767,''
+Courier alias,838,SHP-100358,'parcelo' -> Parcelo
+Courier alias,842,SHP-100941,'Nordpost' -> NordPost
+Missing shipped_at,848,SHP-100462,''
+Missing delivered_at,848,SHP-100462,''
+Mixed date formats,852,SHP-100460,delivered_at parsed explicitly as day/month/year
+Courier alias,853,SHP-100894,'NORDPOST' -> NordPost
+Delivery before shipping,853,SHP-100894,Negative elapsed transit time; no timezone information
+Mixed date formats,855,SHP-101180,delivered_at parsed explicitly as day/month/year
+Delivery in a later month,855,SHP-101180,Retain under shipping month
+Courier alias,857,SHP-100429,' Parcelo' -> Parcelo
+Missing delivered_at,859,SHP-101010,''
+Delivered without delivery timestamp,859,SHP-101010,Cannot determine delivery outcome against SLA
+Mixed date formats,866,SHP-100384,delivered_at parsed explicitly as day/month/year
+Missing delivered_at,869,SHP-100238,''
+Cancelled with shipping timestamp,869,SHP-100238,Shipping recorded before/alongside cancellation; exclude cancellation
+Delivery in a later month,871,SHP-100432,Retain under shipping month
+Delivery in a later month,873,SHP-100513,Retain under shipping month
+Mixed date formats,874,SHP-100114,delivered_at parsed explicitly as day/month/year
+Mixed date formats,875,SHP-100719,delivered_at parsed explicitly as day/month/year
+Missing delivered_at,878,SHP-100712,''
+Delivered without delivery timestamp,878,SHP-100712,Cannot determine delivery outcome against SLA
+Courier alias,881,SHP-100201,'SWIFTSHIP' -> SwiftShip
+Delivery in a later month,881,SHP-100201,Retain under shipping month
+Missing delivered_at,882,SHP-100198,''
+Missing delivered_at,890,SHP-100869,''
+Delivered without delivery timestamp,890,SHP-100869,Cannot determine delivery outcome against SLA
+Delivery in a later month,893,SHP-100795,Retain under shipping month
+Mixed date formats,896,SHP-101184,delivered_at parsed explicitly as day/month/year
+Delivery in a later month,898,SHP-100070,Retain under shipping month
+Delivery in a later month,900,SHP-100343,Retain under shipping month
+Missing delivered_at,908,SHP-100956,''
+Delivery in a later month,919,SHP-100467,Retain under shipping month
+Courier alias,920,SHP-100360,'Parcelo B.V.' -> Parcelo
+Delivery in a later month,925,SHP-100087,Retain under shipping month
+Delivery in a later month,928,SHP-100502,Retain under shipping month
+Missing shipped_at,931,SHP-100960,''
+Missing delivered_at,931,SHP-100960,''
+Missing shipped_at,934,SHP-101143,''
+Missing delivered_at,934,SHP-101143,''
+Courier alias,936,SHP-100536,'parcelo' -> Parcelo
+Missing delivered_at,950,SHP-100764,''
+Delivery in a later month,962,SHP-100149,Retain under shipping month
+Courier alias,964,SHP-101069,'royallink' -> RoyalLink
+Missing shipped_at,966,SHP-100312,''
+Missing delivered_at,966,SHP-100312,''
+Courier alias,967,SHP-100499,'parcelo' -> Parcelo
+Missing delivered_at,968,SHP-100855,''
+Cancelled with shipping timestamp,968,SHP-100855,Shipping recorded before/alongside cancellation; exclude cancellation
+Courier alias,970,SHP-100018,'swiftship' -> SwiftShip
+Delivery in a later month,972,SHP-100056,Retain under shipping month
+Missing delivered_at,973,SHP-101195,''
+Courier alias,974,SHP-101006,'Royal Link' -> RoyalLink
+Missing delivered_at,976,SHP-100328,''
+Missing shipped_at,978,SHP-101145,''
+Missing delivered_at,978,SHP-101145,''
+Courier alias,983,SHP-101202,'Royal Link' -> RoyalLink
+Delivery in a later month,984,SHP-100081,Retain under shipping month
+Delivery before shipping,986,SHP-100354,Negative elapsed transit time; no timezone information
+Courier alias,989,SHP-100047,'SWIFTSHIP' -> SwiftShip
+Delivery before shipping,994,SHP-100478,Negative elapsed transit time; no timezone information
+Courier alias,996,SHP-100416,'Parcelo B.V.' -> Parcelo
+Delivery in a later month,1002,SHP-100266,Retain under shipping month
+Courier alias,1005,SHP-100976,'NORDPOST' -> NordPost
+Missing delivered_at,1005,SHP-100976,''
+Delivery in a later month,1009,SHP-100612,Retain under shipping month
+Courier alias,1010,SHP-101011,'royallink' -> RoyalLink
+Missing shipped_at,1015,SHP-100039,''
+Missing delivered_at,1015,SHP-100039,''
+Courier alias,1016,SHP-101187,'Royal Link' -> RoyalLink
+Missing delivered_at,1016,SHP-101187,''
+Missing delivered_at,1020,SHP-100754,''
+Courier alias,1025,SHP-101158,'royallink' -> RoyalLink
+Missing delivered_at,1025,SHP-101158,''
+Cancelled with shipping timestamp,1025,SHP-101158,Shipping recorded before/alongside cancellation; exclude cancellation
+Missing delivered_at,1027,SHP-101171,''
+Cancelled with shipping timestamp,1027,SHP-101171,Shipping recorded before/alongside cancellation; exclude cancellation
+Delivery in a later month,1030,SHP-100413,Retain under shipping month
+Delivery in a later month,1036,SHP-100578,Retain under shipping month
+Courier alias,1043,SHP-100872,'NORDPOST' -> NordPost
+Delivery in a later month,1044,SHP-101081,Retain under shipping month
+Mixed date formats,1045,SHP-101033,delivered_at parsed explicitly as day/month/year
+Delivery in a later month,1045,SHP-101033,Retain under shipping month
+Missing delivered_at,1046,SHP-100991,''
+Delivered without delivery timestamp,1046,SHP-100991,Cannot determine delivery outcome against SLA
+Courier alias,1047,SHP-101048,'royallink' -> RoyalLink
+Missing delivered_at,1048,SHP-100884,''
+Delivered without delivery timestamp,1048,SHP-100884,Cannot determine delivery outcome against SLA
+Mixed date formats,1050,SHP-100235,delivered_at parsed explicitly as day/month/year
+Mixed date formats,1051,SHP-100185,delivered_at parsed explicitly as day/month/year
+Mixed date formats,1054,SHP-100387,delivered_at parsed explicitly as day/month/year
+Delivery in a later month,1056,SHP-100254,Retain under shipping month
+Missing shipped_at,1065,SHP-100108,''
+Missing delivered_at,1065,SHP-100108,''
+Missing delivered_at,1070,SHP-100824,''
+Cancelled with shipping timestamp,1070,SHP-100824,Shipping recorded before/alongside cancellation; exclude cancellation
+Missing shipped_at,1075,SHP-100760,''
+Missing delivered_at,1075,SHP-100760,''
+Missing delivered_at,1077,SHP-100054,''
+Cancelled with shipping timestamp,1077,SHP-100054,Shipping recorded before/alongside cancellation; exclude cancellation
+Delivery in a later month,1080,SHP-101111,Retain under shipping month
+Missing delivered_at,1081,SHP-100338,''
+Delivery in a later month,1082,SHP-100206,Retain under shipping month
+Missing delivered_at,1086,SHP-100952,''
+Cancelled with shipping timestamp,1086,SHP-100952,Shipping recorded before/alongside cancellation; exclude cancellation
+Delivery in a later month,1087,SHP-101082,Retain under shipping month
+Courier alias,1088,SHP-100136,'SWIFTSHIP' -> SwiftShip
+Courier alias,1090,SHP-100288,'SWIFTSHIP' -> SwiftShip
+Missing shipped_at,1091,SHP-100619,''
+Missing delivered_at,1091,SHP-100619,''
+Missing shipped_at,1094,SHP-100321,''
+Missing delivered_at,1094,SHP-100321,''
+Mixed date formats,1095,SHP-100501,delivered_at parsed explicitly as day/month/year
+Courier alias,1099,SHP-100424,'parcelo' -> Parcelo
+Mixed date formats,1099,SHP-100424,delivered_at parsed explicitly as day/month/year
+Missing delivered_at,1103,SHP-100626,''
+Cancelled with shipping timestamp,1103,SHP-100626,Shipping recorded before/alongside cancellation; exclude cancellation
+Missing delivered_at,1104,SHP-100218,''
+Cancelled with shipping timestamp,1104,SHP-100218,Shipping recorded before/alongside cancellation; exclude cancellation
+Missing delivered_at,1108,SHP-100964,''
+Courier alias,1109,SHP-100407,'parcelo' -> Parcelo
+Missing shipped_at,1110,SHP-100517,''
+Missing delivered_at,1110,SHP-100517,''
+Delivery in a later month,1127,SHP-100464,Retain under shipping month
+Missing delivered_at,1131,SHP-100747,''
+Delivery before shipping,1132,SHP-100069,Negative elapsed transit time; no timezone information
+Courier alias,1136,SHP-100546,'Parcelo B.V.' -> Parcelo
+Delivery in a later month,1138,SHP-101064,Retain under shipping month
+Mixed date formats,1143,SHP-101175,delivered_at parsed explicitly as day/month/year
+Delivery in a later month,1143,SHP-101175,Retain under shipping month
+Missing shipped_at,1145,SHP-100641,''
+Missing delivered_at,1145,SHP-100641,''
+Missing delivered_at,1149,SHP-100726,''
+Delivery in a later month,1151,SHP-100437,Retain under shipping month
+Delivery in a later month,1153,SHP-100989,Retain under shipping month
+Delivery in a later month,1163,SHP-100868,Retain under shipping month
+Courier alias,1167,SHP-100442,' Parcelo' -> Parcelo
+Delivery in a later month,1169,SHP-101136,Retain under shipping month
+Courier alias,1175,SHP-101049,'royallink' -> RoyalLink
+Missing delivered_at,1178,SHP-100339,''
+Missing delivered_at,1180,SHP-100078,''
+Cancelled with shipping timestamp,1180,SHP-100078,Shipping recorded before/alongside cancellation; exclude cancellation
+Delivery in a later month,1185,SHP-100175,Retain under shipping month
+Delivery in a later month,1189,SHP-100414,Retain under shipping month
+Missing delivered_at,1192,SHP-100263,''
+Mixed date formats,1193,SHP-100396,delivered_at parsed explicitly as day/month/year
+Courier alias,1194,SHP-100094,'swiftship' -> SwiftShip
+Missing delivered_at,1200,SHP-100725,''
+Courier alias,1201,SHP-101221,'Royal Link' -> RoyalLink
+Delivery in a later month,1209,SHP-100544,Retain under shipping month
+Delivery before shipping,1211,SHP-100431,Negative elapsed transit time; no timezone information
+Courier alias,1212,SHP-100919,'NORDPOST' -> NordPost
+Missing delivered_at,1217,SHP-101157,''
+Delivered without delivery timestamp,1217,SHP-101157,Cannot determine delivery outcome against SLA
+Delivery in a later month,1218,SHP-100164,Retain under shipping month
+Missing delivered_at,1219,SHP-101037,''
+Delivered without delivery timestamp,1219,SHP-101037,Cannot determine delivery outcome against SLA
+Delivery in a later month,1224,SHP-100702,Retain under shipping month
+Missing delivered_at,1225,SHP-100310,''
+Missing delivered_at,1226,SHP-100797,''
+Missing delivered_at,1227,SHP-100739,''
+Delivery in a later month,1232,SHP-100477,Retain under shipping month
+Delivery in a later month,1233,SHP-100180,Retain under shipping month
+Missing delivered_at,1236,SHP-100855,''
+Cancelled with shipping timestamp,1236,SHP-100855,Shipping recorded before/alongside cancellation; exclude cancellation
+Missing delivered_at,1238,SHP-101009,''
+Cancelled with shipping timestamp,1238,SHP-101009,Shipping recorded before/alongside cancellation; exclude cancellation
+Delivery in a later month,1240,SHP-101203,Retain under shipping month
+Exact duplicate copy,540,SHP-100003,Same raw fields as source record 275
+Consistent status progression,147,SHP-100086,Use valid delivered record 419; update timestamp unavailable
+Consistent status progression,419,SHP-100086,Use valid delivered record 419; update timestamp unavailable
+Consistent status progression,217,SHP-100101,Use valid delivered record 1034; update timestamp unavailable
+Consistent status progression,1034,SHP-100101,Use valid delivered record 1034; update timestamp unavailable
+Exact duplicate copy,648,SHP-100188,Same raw fields as source record 110
+Consistent status progression,882,SHP-100198,Use valid delivered record 884; update timestamp unavailable
+Consistent status progression,884,SHP-100198,Use valid delivered record 884; update timestamp unavailable
+Exact duplicate copy,1006,SHP-100232,Same raw fields as source record 969
+Exact duplicate copy,858,SHP-100250,Same raw fields as source record 720
+Exact duplicate copy,1192,SHP-100263,Same raw fields as source record 787
+Consistent status progression,701,SHP-100263,Use valid delivered record 701; update timestamp unavailable
+Consistent status progression,787,SHP-100263,Use valid delivered record 701; update timestamp unavailable
+Exact duplicate copy,398,SHP-100409,Same raw fields as source record 244
+Exact duplicate copy,729,SHP-100421,Same raw fields as source record 537
+Exact duplicate copy,846,SHP-100497,Same raw fields as source record 4
+Consistent status progression,338,SHP-100616,Use valid delivered record 338; update timestamp unavailable
+Consistent status progression,802,SHP-100616,Use valid delivered record 338; update timestamp unavailable
+Consistent status progression,656,SHP-100747,Use valid delivered record 656; update timestamp unavailable
+Consistent status progression,1131,SHP-100747,Use valid delivered record 656; update timestamp unavailable
+Consistent status progression,991,SHP-100754,Use valid delivered record 991; update timestamp unavailable
+Consistent status progression,1020,SHP-100754,Use valid delivered record 991; update timestamp unavailable
+Exact duplicate copy,1236,SHP-100855,Same raw fields as source record 968
+Consistent status progression,141,SHP-100871,Use valid delivered record 829; update timestamp unavailable
+Consistent status progression,829,SHP-100871,Use valid delivered record 829; update timestamp unavailable
+Exact duplicate copy,877,SHP-100887,Same raw fields as source record 482
+Exact duplicate copy,887,SHP-101020,Same raw fields as source record 252
+Exact duplicate copy,1140,SHP-101115,Same raw fields as source record 388

@@ -1,0 +1,4 @@
+service_level,sla_business_days,sla_definition
+Express,2,Delivered within 2 business days of shipped_at
+Standard,5,Delivered within 5 business days of shipped_at
+Economy,7,Delivered within 7 business days of shipped_at

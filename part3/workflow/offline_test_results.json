@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "scope": "Offline plumbing with mock responses only; no GPT-4o/n8n execution",
+  "checks": [
+    "CSV round-trip preserves 640 original rows and multiline bodies",
+    "40 calibration IDs; no reference-label leakage",
+    "Default full run covers all 640 IDs once in 32 requests; optional 80-ticket chunks also cover all IDs",
+    "Long-body head/tail preservation and forced review",
+    "Reject duplicate, missing, unknown IDs/categories, refusals and truncated responses",
+    "Binary CSV/JSON export",
+    "No embedded credential"
+  ]
+}

@@ -1,0 +1,11 @@
+tmp/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.venv/
+*.pdf
+*.png
+.DS_Store
+Thumbs.db

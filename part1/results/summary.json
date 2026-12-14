@@ -1,0 +1,26 @@
+{
+  "raw_rows": 1250,
+  "unique_shipments": 1230,
+  "exact_duplicate_copies_removed": 12,
+  "superseded_in_transit_records": 8,
+  "eligibility_counts": {
+    "eligible_delivered": 1103,
+    "cancelled": 49,
+    "unmeasurable_delivered": 31,
+    "in_transit": 47
+  },
+  "on_time": 979,
+  "late": 124,
+  "eligible_delivered": 1103,
+  "on_time_rate_pct": 88.75793291024479,
+  "same_time_deadline_on_time": 843,
+  "same_time_deadline_rate_pct": 76.42792384406165,
+  "deadline_sensitive_shipments": 136,
+  "in_transit_by_shipping_month": {
+    "2026-06": 47
+  },
+  "source_sha256": {
+    "shipments.csv": "fc34a0a64d9645dd3ff78f5c4a2e67c6be65c628bba99cdae038f20280a4f82e",
+    "sla_reference.csv": "a569f651ba97f402c275d0853e06e848d7ba8108d2405ece4d26cc6184342d7e"
+  }
+}

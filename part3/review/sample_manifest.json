@@ -1,0 +1,9 @@
+{
+  "source_sha256": "0dd92a750a9942cc84f1aa65151e9d72f14a30486dde5a203f667c84e6e150fb",
+  "source_tickets": 640,
+  "sample_tickets": 40,
+  "categories_covered": 15,
+  "category_review_flags": 4,
+  "selection": "Purposive development sample; not random; no population-frequency inference.",
+  "labels": "Assistant proposed for user review. No model calls performed."
+}

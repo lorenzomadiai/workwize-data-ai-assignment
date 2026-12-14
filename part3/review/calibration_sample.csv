@@ -1,0 +1,1252 @@
+﻿ticket_id,created_at,channel,requester_email,priority,subject,body,expected_category,expected_category_name,expected_needs_review,expected_reason,selection_reason,label_status
+TKT-40027,2026-06-16 14:29:18,,tom.okafor@brightlane.com,HIGH,Delayed delivery,Tracking for SHP-100133 has said 'out for delivery' since Tuesday and nothing has arrived. Karim cannot start work without it.,delivery_delay,Delivery delays and tracking,False,Outbound delivery is stalled and equipment has not arrived.,Clear delay; missing channel,assistant_proposed_for_review
+TKT-40350,2026-03-26 22:56:40,EMAIL,ravi.okafor@nuvora.com,urgent,Redirect shipment,"<div dir=3D""ltr"">Elena&nbsp;will&nbsp;be abroad next week - can SHP-100904 go to our Hexon Media office in Lyon instead of tehir home address?<br>
+
+--
+Dylan Okafor
+IT Operations | Palisade Group
++31 6 60075566
+</div>=20",delivery_change,Order and delivery changes,False,Customer explicitly asks to redirect a shipment to an office.,HTML and misspellings,assistant_proposed_for_review
+TKT-40371,2026-06-27 06:24:40,portal,ines.novak@veldtanalytics.com,P2,Failed delivery attempt,The courier tried to deliver SHP-100096 while Milan was at work. The note says they'll retry but nothing since. Can you arrange a new attempt?,failed_delivery,Failed delivery attempts,False,Customer asks for another delivery attempt after the recipient was absent.,Failed attempt,assistant_proposed_for_review
+TKT-40567,2026-02-05T02:26:15Z,chat,zoe.tanaka@palisadegroup.com,,Wrong model delivered,"We ordered a standing desk converter for Pieter but received a HP EliteBook 840 instead. Serial doesn't match the order either.
+
+> On 28 Apr 2026 support@workwize.com wrote:
+> Thanks for reaching out, we are looking into this and will
+> come back to you within one business day.
+> 
+>> Original message:
+>> We ordered a standing desk converter for Pieter but received a HP Elit...",wrong_missing_items,Wrong or missing items,False,Received equipment does not match the ordered model.,Wrong goods; quoted replies,assistant_proposed_for_review
+TKT-40360,2026-02-12 22:42:33,chat,sanne.lindqvist@brightlane.com,low,Damaged laptop received,The MacBook Pro 14 for Milan arrived today with a cracked screen The box was visibly dented Photos attached How do we proceed?,damage_on_arrival,Damage on arrival,False,A cracked screen and dented box are reported on arrival.,Clear arrival damage,assistant_proposed_for_review
+TKT-40411,2026-01-30 00:00:29,Chat,priya.moreau@hexonmedia.com,urgent,Repair request,"Anna's MacBook Pro 14 keyboard has three dead keys. It's 5 months old. How do we get it repaired under warranty?
+
+--
+Femke Bianchi
+IT Operations | Mistral Legal
++31 6 29816163
+",device_support,Device support and warranty,False,Customer requests repair of a five-month-old device with broken keys.,Warranty,assistant_proposed_for_review
+TKT-40150,2026-02-05 18:42:12,email,lukas.hassan@veldtanalytics.com,urgent,Offboarding - laptop pickup,"Hugo is leaving Palisade Group at the end of the month. Can you schedule retrieval of their Lenovo ThinkPad X1? They're based in Toronto.
+
+> On 25 May 2026 support@workwize.com wrote:
+> Thanks for reaching out, we are looking into this and will
+> come back to you within one business day.
+> 
+>> Original message:
+>> Hugo is leaving Palisade Group at the end of the month. Can you schedu...",retrieval_request,Return and retrieval requests,False,Customer asks to schedule collection of a departing employee's equipment.,Offboarding; quoted history,assistant_proposed_for_review
+TKT-40007,14/02/2026 19:31,Portal,marta.reyes@brightlane.com,High,Courier no-show for pickup,"The courier didn't show up again for the collection at Mei's home. Second failed pickup for this offboarding. Please escalate.
+
+Jorge
+---------------------------------
+This email and any attachments are confidential and intended solely for the addressee. If you have received it in error, please notify the sender and delete it.
+ 🙂",retrieval_problem,Return and retrieval problems,False,An existing collection failed twice and needs escalation.,Repeated missed pickup,assistant_proposed_for_review
+TKT-40160,15/03/2026 12:38,,nadia.reyes@nuvora.com,2,Invoice discrepancy,Invoice #20895 charges us for 11 shipments but we count 8 in the portal for that period. Can you reconcile?,billing,Customer billing and refunds,False,Customer requests reconciliation of shipment charges on an invoice.,Invoice discrepancy,assistant_proposed_for_review
+TKT-40287,2026-05-15 03:43:41,Email,tobias.vries@northware.com,P1,Portal error when ordering,"Every time I try to place an order for Dublin I get 'no eligible warehouse items found'. It worked last week.
+
+> On 29 Mar 2026 support@workwize.com wrote:
+> Thanks for reaching out, we are looking into this and will
+> come back to you within one business day.
+> 
+>> Original message:
+>> Every time I try to place an order for Dublin I get 'no eligible wareh...",platform_problem,Platform and integration problems,False,Customer reports a repeatable portal ordering error that previously did not occur.,Ordering error vs availability,assistant_proposed_for_review
+TKT-40105,2026-05-23 07:23:40,portal,aisha.okafor@sonderby.com,urgent,User permissions,"Can we give our office manager access to create orders without seeing invoicing? What roles exist?
+
+--
+Jorge Tanaka
+IT Operations | Mistral Legal
++31 6 14770956
+",account_howto,Account administration and how-to,False,Customer asks which access roles permit ordering without invoice visibility.,Permissions,assistant_proposed_for_review
+TKT-40497,2026-02-24 02:38:17,Portal,ines.novak@optiqo.com,,Can you source monitors in India?,Do you support delivry of Dell UltraSharp 24 to India and if so whats teh customs situation?,purchasing_availability,Product availability and purchasing,False,Customer asks whether products can be supplied to India before ordering.,Pre-order country coverage,assistant_proposed_for_review
+TKT-40281,2026-04-03T14:25:39Z,email,ines.kowalski@bluegrid.com,low,Certificate of data wipe,"<div dir=3D""ltr"">For&nbsp;the&nbsp;9 devices returned last month we need certificates of secure erasure for our ISO audit. Can you provide these?<br>
+
+Thanks!
+Ravi
+</div>=20",compliance_documents,Compliance and documentation,False,Customer requests secure-erasure certificates for an audit.,HTML; data-wipe certificates,assistant_proposed_for_review
+TKT-40598,2026-03-26 23:09:54,portal,tom.moreau@sonderby.com,2,Out of office,,other_correspondence,Other correspondence and no-action messages,False,"The subject identifies an out-of-office response, with no contrary content.",Clear subject; empty body,assistant_proposed_for_review
+TKT-40156,2026-06-10 20:30:42,EMAIL,elena.hassan@klarwerk.com,low,Job application,Hi! I saw you're hiring for operations roles. Can I send my CV somewhere directly?,other_correspondence,Other correspondence and no-action messages,False,"Sender asks where to submit a job application, rather than requesting customer support.",Recruitment; routing needed,assistant_proposed_for_review
+TKT-40005,2026-05-15 21:53:51,chat,ravi.kowalski@fernhilllabs.com,Normal,Help,?,insufficient_information,Insufficient information,True,The subject Help and body ? do not identify a request.,Vague subject and body,assistant_proposed_for_review
+TKT-40115,2026-05-04 01:54:06,Email,diego.lindqvist@datastok.com,HIGH,Damaged + charged,"The LG 27"" monitor arrived damaged AND we were invoiced already. Priority one is a replacement for Marta, we'll sort the invoice after.
+
+> On 17 May 2026 support@workwize.com wrote:
+> Thanks for reaching out, we are looking into this and will
+> come back to you within one business day.
+> 
+>> Original message:
+>> The LG 27"" monitor arrived damaged AND we were invoiced already. Prior...",damage_on_arrival,Damage on arrival,False,Customer explicitly prioritizes replacement of a damaged monitor over billing.,Multiple topics; explicit priority,assistant_proposed_for_review
+TKT-40618,2026-02-06 08:17:19,Portal,elena.bianchi@mistrallegal.com,high,Old laptop,"<div dir=3D""ltr"">Tobiass&nbsp;old&nbsp;standing desk converter has a broken hinge anyway but tehyve now left teh company - teh main thing we need is a pickup arranged.</div>=20",retrieval_request,Return and retrieval requests,False,"Despite mentioning a broken hinge, the explicit request is offboarding pickup.",Damage as background; HTML,assistant_proposed_for_review
+TKT-40395,2026-04-03 01:52:57,EMAIL,marta.kowalski@hexonmedia.com,urgent,Tracking visibility,"For SHP-101155 we can see tracking fine, but our HR team asks: is there a way to give employees themselves a tracking link automatically?",account_howto,Account administration and how-to,False,Tracking works; customer asks how to give employees tracking links automatically.,Tracking keyword distractor,assistant_proposed_for_review
+TKT-40523,2026-01-20 15:31:23,Email,femke.novak@nuvora.com,HIGH,Delivery question,"Tracking shows the attempt failed because nobody was home. Jorge is at the office on weekdays - can future attempts go to the office address instead?
+
+Femke
+---------------------------------
+This email and any attachments are confidential and intended solely for the addressee. If you have received it in error, please notify the sender and delete it.
+
+
+> On 03 Apr 2026 support@workwize.com wrote:
+> Thanks for reaching out, we are looking into this and will
+> come back to you within one business day.
+> 
+>> Original message:
+>> Tracking shows the attempt failed because nobody was home. Jorge is at...",delivery_change,Order and delivery changes,False,Customer explicitly requests that future attempts use the office address.,Failed attempt vs new address,assistant_proposed_for_review
+TKT-40257,2026-03-06 05:34:58,Portal,ines.bianchi@nuvora.com,normal,Retrieval status?,"What's the status of the retrieval for Lena? The box was handed over 11 days ago but the portal still shows 'awaiting pickup'.
+
+Kind regards,
+Lukas Tanaka
+People Operations, Cobalt & Co
+
+
+> On 30 May 2026 support@workwize.com wrote:
+> Thanks for reaching out, we are looking into this and will
+> come back to you within one business day.
+> 
+>> Original message:
+>> What's the status of the retrieval for Lena? The box was handed over 1...",retrieval_problem,Return and retrieval problems,False,Customer asks about a specific return whose collection status is incorrect.,Stale return status vs portal bug,assistant_proposed_for_review
+TKT-40638,2026-03-18 16:18:00,portal,ops3@optiqo.com,high,Webhook payload question,"Your webhook now sends a field we don't recognise:
+
+```json
+{
+  ""event"": ""shipment.updated"",
+  ""category"": ""delivery_delay"",
+  ""status"": ""IN_TRANSIT"",
+  ""shipment_id"": ""SHP-100455""
+}
+```
+
+Where is the `category` field documented? Our parser rejects unknown fields and the sync has stopped.",platform_problem,Platform and integration problems,False,"The request concerns a webhook change breaking an integration, not the example delivery_delay value.",Embedded category string in JSON,assistant_proposed_for_review
+TKT-40583,2026-05-27 10:21:15,portal,zoe.bianchi@veldtanalytics.com,low,Invoice for OUR services,"Attached is our invoice for the translation services delivered in June. Please forward to your AP department.
+
+Kind regards,
+Clara de Vries
+People Operations, Palisade Group
+",other_correspondence,Other correspondence and no-action messages,False,Sender is invoicing Workwize for supplied services and asks for accounts-payable routing.,Supplier invoice vs customer billing,assistant_proposed_for_review
+TKT-40309,2026-04-28 02:02:42,web_form,zoe.okafor@veldtanalytics.com,Normal,Great service as always,Wonderful - another 'guaranteed' next day delivery now on day 12. SHP-100503. Any chance it arrives this month?,delivery_delay,Delivery delays and tracking,False,The positive-sounding subject is sarcasm; the body complains about a late shipment.,Sarcastic subject,assistant_proposed_for_review
+TKT-40047,2026-03-22 22:57:04,EMAIL,ida.reyes@klarwerk.com,low,Re: Order update,"Received, thank you.",other_correspondence,Other correspondence and no-action messages,False,"Received, thank you contains no new actionable support request.",Acknowledgement,assistant_proposed_for_review
+TKT-40337,05/05/2026 06:15,Chat,sam.novak@veldtanalytics.com,low,Re: your reminder,"You sent a reminder that Hugo's device is overdue for return. They left in March and we already shipped it back - your portal just never updated it.
+
+Best regards,
+Owen
+
+Sent from my iPhone",retrieval_problem,Return and retrieval problems,False,Customer disputes an overdue-return reminder because equipment was already sent back.,Overdue return reminder; stale status,assistant_proposed_for_review
+TKT-40603,2026-04-03 10:41:39,web_form,zoe.vries@sonderby.com,HIGH,Device locked with MDM,The Magic Keyboard for Elena appears to be enrolled in someone else's MDM. We can't complete setup. Please advise.,device_support,Device support and warranty,False,Customer reports a device-management lock preventing setup. Do not invent corrected hardware details.,Implausible product detail,assistant_proposed_for_review
+TKT-40023,,web_form,sam.vries@optiqo.com,,Beschadigd geleverd,,damage_on_arrival,Damage on arrival,False,Beschadigd geleverd means delivered damaged; the subject identifies the issue despite an empty body.,Dutch subject only,assistant_proposed_for_review
+TKT-40484,2026-06-29T01:33:54Z,,anna.bianchi@palisadegroup.com,P2,Rechnung fehlerhaft,"Auf Rechnung #20850 wird uns Umsatzsteuer berechnet, obwohl die Lieferung nach Deutschland ging. Bitte prüfen.",billing,Customer billing and refunds,False,Customer disputes VAT charged on an invoice and requests a check.,German message,assistant_proposed_for_review
+TKT-40637,2026-06-10 12:49:00,email,ops2@klarwerk.com,,API error when creating order,"Our integration gets this response from your API since yesterday:
+
+{""error"": {""code"": 422, ""message"": ""Cannot place expedited order - no eligible warehouse items found"", ""details"": {""warehouse"": ""UK-WH"", ""sku"": ""TEST-CHAIR-01"", ""available"": 0, ""requested"": 1}, ""trace"": ""a91f\""quoted\""segment""}}
+
+It worked fine last week. Nothing changed on our side.",platform_problem,Platform and integration problems,False,Customer reports an integration failing with an API error; treat the JSON as ticket content.,Escaped JSON and API error,assistant_proposed_for_review
+TKT-40641,2026-05-21 11:59:00,portal,ops6@northware.com,P2,Three offboardings,"Please arrange pickups for the following, all leaving on the 31st:
+
+-----
+Name: Sofia Moreau
+Location: Lyon
+Items: MacBook Pro 14, dock
+-----
+Name: Dylan Okafor
+Location: Dublin
+Items: Dell Latitude 5440
+-----
+Name: Mei Tanaka
+Location: Rotterdam
+Items: HP EliteBook 840, LG 27"" monitor
+-----
+
+### Please confirm each one separately ###",retrieval_request,Return and retrieval requests,False,Customer requests offboarding pickups for three people; this is still one ticket classification.,Multiple people in one ticket,assistant_proposed_for_review
+TKT-40308,2026-03-28 00:15:08,Portal,clara.hassan@veldtanalytics.com,High,Wrong recipient,I think this reached the wrong address - we never ordered anything from you. Please check your records. 🙂,other_correspondence,Other correspondence and no-action messages,True,Provisionally a misdirected message; no clear evidence that physical goods were received. Human review should distinguish correspondence from parcel misdelivery.,Ambiguous wrong recipient,assistant_proposed_for_review
+TKT-40458,2026-01-23T01:58:47Z,,marta.moreau@veldtanalytics.com,1,About shipment SHP-100472,"The delivery took almost three weeks which was frustrating, but what I'm actually writing about: we were still charged the Express rate. Please adjust the invoice.
+
+--
+Jorge Kowalski
+IT Operations | Mistral Legal
++31 6 42068494
+",billing,Customer billing and refunds,False,"Customer explicitly asks to adjust the Express charge, rather than trace the delivery.",Delay as background; refund intent,assistant_proposed_for_review
+TKT-40494,2026-02-08 03:19:46,chat,ben.reyes@brightlane.com,urgent,Question,See attached.,insufficient_information,Insufficient information,True,Question and See attached give no request details; no attachment content is supplied.,Unavailable attachment,assistant_proposed_for_review
+TKT-40492,2026-01-19 22:05:38,Portal,zoe.tanaka@fernhilllabs.com,P2,Login loop,Since this morning our SSO login redirects in a loop and never lands in the portal. Three colleagues have the same issue.,platform_problem,Platform and integration problems,False,SSO redirects in a loop for multiple users; an existing login function fails.,Broken login vs access administration,assistant_proposed_for_review
+TKT-40483,2026-02-16 03:37:39,chat,ida.vries@mistrallegal.com,high,Offboarding - laptop pickup,"Elena is leaving Fernhill Labs at the end of the month. Can you schedule retrieval of their Logitech MX Master 3? They're based in Warsaw.
+
+> On 08 Apr 2026 support@workwize.com wrote:
+> Thanks for reaching out, we are looking into this and will
+> come back to you within one business day.
+> 
+>> Original message:
+>> Elena is leaving Fernhill Labs at the end of the month. Can you schedu...",retrieval_request,Return and retrieval requests,False,Customer asks for equipment pickup for an offboarding. Product and quoted-date inconsistencies do not change that intent.,User-discussed example; metadata contradictions,assistant_proposed_for_review
+TKT-40234,2026-05-02 16:39:54,EMAIL,owen.moreau@northware.com,2,,,insufficient_information,Insufficient information,True,Neither subject nor body provides information about the request.,Empty subject and body,assistant_proposed_for_review
+TKT-40639,2026-05-14 17:26:00,portal,ops4@datastok.com,normal,FW: FW: FW: RE: shipment SHP-100672 - week 3,"Escalating this whole thread. Short version: shipment SHP-100672 for our new hire in Madrid is three weeks late and nobody has given us an ETA. Full history below.
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+
+
+> On 12 May 2026 support@workwize.com wrote:
+> Thanks for reaching out. We have escalated this with the courier and will
+> revert within one business day. Your reference is WZ-88214.
+>
+>> On 11 May 2026 anna.lindqvist@brightlane.com wrote:
+>> Following up again, still no movement on the tracking page. The employee
+>> has now been without equipment for over a week and is borrowing a
+>> personal laptop, which our security policy does not allow.
+>>
+>>> On 8 May 2026 support@workwize.com wrote:
+>>> We are looking into this and will come back to you shortly.
+",delivery_delay,Delivery delays and tracking,False,The opening message asks for an ETA for a shipment three weeks late; repeated quoted history is background.,Very long repeated email chain,assistant_proposed_for_review
+TKT-40640,2026-05-19 13:59:00,web_form,ops5@bluegrid.com,,Laptop overheating - logs attached inline,"The ThinkPad X1 we received for Karim shuts down under load. Our IT pulled the sensor logs, pasting them here since your form doesn't accept attachments:
+
+2026-06-01T00:00:00Z kernel: [thermal] sensor0 temp=70C fan_rpm=4200 throttle=on pid=1000
+2026-06-02T01:07:13Z kernel: [thermal] sensor1 temp=71C fan_rpm=4237 throttle=off pid=1001
+2026-06-03T02:14:26Z kernel: [thermal] sensor2 temp=72C fan_rpm=4274 throttle=off pid=1002
+2026-06-04T03:21:39Z kernel: [thermal] sensor3 temp=73C fan_rpm=4311 throttle=on pid=1003
+2026-06-05T04:28:52Z kernel: [thermal] sensor0 temp=74C fan_rpm=4348 throttle=off pid=1004
+2026-06-06T05:35:05Z kernel: [thermal] sensor1 temp=75C fan_rpm=4385 throttle=off pid=1005
+2026-06-07T06:42:18Z kernel: [thermal] sensor2 temp=76C fan_rpm=4422 throttle=on pid=1006
+2026-06-08T07:49:31Z kernel: [thermal] sensor3 temp=77C fan_rpm=4459 throttle=off pid=1007
+2026-06-09T08:56:44Z kernel: [thermal] sensor0 temp=78C fan_rpm=4496 throttle=off pid=1008
+2026-06-10T09:03:57Z kernel: [thermal] sensor1 temp=79C fan_rpm=4533 throttle=on pid=1009
+2026-06-11T00:10:10Z kernel: [thermal] sensor2 temp=80C fan_rpm=4570 throttle=off pid=1010
+2026-06-12T01:17:23Z kernel: [thermal] sensor3 temp=81C fan_rpm=4607 throttle=off pid=1011
+2026-06-13T02:24:36Z kernel: [thermal] sensor0 temp=82C fan_rpm=4644 throttle=on pid=1012
+2026-06-14T03:31:49Z kernel: [thermal] sensor1 temp=83C fan_rpm=4681 throttle=off pid=1013
+2026-06-15T04:38:02Z kernel: [thermal] sensor2 temp=84C fan_rpm=4718 throttle=off pid=1014
+2026-06-16T05:45:15Z kernel: [thermal] sensor3 temp=85C fan_rpm=4755 throttle=on pid=1015
+2026-06-17T06:52:28Z kernel: [thermal] sensor0 temp=86C fan_rpm=4792 throttle=off pid=1016
+2026-06-18T07:59:41Z kernel: [thermal] sensor1 temp=87C fan_rpm=4829 throttle=off pid=1017
+2026-06-19T08:06:54Z kernel: [thermal] sensor2 temp=88C fan_rpm=4866 throttle=on pid=1018
+2026-06-20T09:13:07Z kernel: [thermal] sensor3 temp=89C fan_rpm=4903 throttle=off pid=1019
+2026-06-21T00:20:20Z kernel: [thermal] sensor0 temp=90C fan_rpm=4940 throttle=off pid=1020
+2026-06-22T01:27:33Z kernel: [thermal] sensor1 temp=91C fan_rpm=4977 throttle=on pid=1021
+2026-06-23T02:34:46Z kernel: [thermal] sensor2 temp=92C fan_rpm=5014 throttle=off pid=1022
+2026-06-24T03:41:59Z kernel: [thermal] sensor3 temp=93C fan_rpm=5051 throttle=off pid=1023
+2026-06-25T04:48:12Z kernel: [thermal] sensor0 temp=94C fan_rpm=5088 throttle=on pid=1024
+2026-06-26T05:55:25Z kernel: [thermal] sensor1 temp=70C fan_rpm=5125 throttle=off pid=1025
+2026-06-27T06:02:38Z kernel: [thermal] sensor2 temp=71C fan_rpm=5162 throttle=off pid=1026
+2026-06-28T07:09:51Z kernel: [thermal] sensor3 temp=72C fan_rpm=5199 throttle=on pid=1027
+2026-06-01T08:16:04Z kernel: [thermal] sensor0 temp=73C fan_rpm=5236 throttle=off pid=1028
+2026-06-02T09:23:17Z kernel: [thermal] sensor1 temp=74C fan_rpm=5273 throttle=off pid=1029
+2026-06-03T00:30:30Z kernel: [thermal] sensor2 temp=75C fan_rpm=5310 throttle=on pid=1030
+2026-06-04T01:37:43Z kernel: [thermal] sensor3 temp=76C fan_rpm=5347 throttle=off pid=1031
+2026-06-05T02:44:56Z kernel: [thermal] sensor0 temp=77C fan_rpm=5384 throttle=off pid=1032
+2026-06-06T03:51:09Z kernel: [thermal] sensor1 temp=78C fan_rpm=5421 throttle=on pid=1033
+2026-06-07T04:58:22Z kernel: [thermal] sensor2 temp=79C fan_rpm=5458 throttle=off pid=1034
+2026-06-08T05:05:35Z kernel: [thermal] sensor3 temp=80C fan_rpm=5495 throttle=off pid=1035
+2026-06-09T06:12:48Z kernel: [thermal] sensor0 temp=81C fan_rpm=5532 throttle=on pid=1036
+2026-06-10T07:19:01Z kernel: [thermal] sensor1 temp=82C fan_rpm=5569 throttle=off pid=1037
+2026-06-11T08:26:14Z kernel: [thermal] sensor2 temp=83C fan_rpm=5606 throttle=off pid=1038
+2026-06-12T09:33:27Z kernel: [thermal] sensor3 temp=84C fan_rpm=5643 throttle=on pid=1039
+2026-06-13T00:40:40Z kernel: [thermal] sensor0 temp=85C fan_rpm=5680 throttle=off pid=1040
+2026-06-14T01:47:53Z kernel: [thermal] sensor1 temp=86C fan_rpm=5717 throttle=off pid=1041
+2026-06-15T02:54:06Z kernel: [thermal] sensor2 temp=87C fan_rpm=5754 throttle=on pid=1042
+2026-06-16T03:01:19Z kernel: [thermal] sensor3 temp=88C fan_rpm=5791 throttle=off pid=1043
+2026-06-17T04:08:32Z kernel: [thermal] sensor0 temp=89C fan_rpm=5828 throttle=off pid=1044
+2026-06-18T05:15:45Z kernel: [thermal] sensor1 temp=90C fan_rpm=5865 throttle=on pid=1045
+2026-06-19T06:22:58Z kernel: [thermal] sensor2 temp=91C fan_rpm=5902 throttle=off pid=1046
+2026-06-20T07:29:11Z kernel: [thermal] sensor3 temp=92C fan_rpm=5939 throttle=off pid=1047
+2026-06-21T08:36:24Z kernel: [thermal] sensor0 temp=93C fan_rpm=5976 throttle=on pid=1048
+2026-06-22T09:43:37Z kernel: [thermal] sensor1 temp=94C fan_rpm=4213 throttle=off pid=1049
+2026-06-23T00:50:50Z kernel: [thermal] sensor2 temp=70C fan_rpm=4250 throttle=off pid=1050
+2026-06-24T01:57:03Z kernel: [thermal] sensor3 temp=71C fan_rpm=4287 throttle=on pid=1051
+2026-06-25T02:04:16Z kernel: [thermal] sensor0 temp=72C fan_rpm=4324 throttle=off pid=1052
+2026-06-26T03:11:29Z kernel: [thermal] sensor1 temp=73C fan_rpm=4361 throttle=off pid=1053
+2026-06-27T04:18:42Z kernel: [thermal] sensor2 temp=74C fan_rpm=4398 throttle=on pid=1054
+2026-06-28T05:25:55Z kernel: [thermal] sensor3 temp=75C fan_rpm=4435 throttle=off pid=1055
+2026-06-01T06:32:08Z kernel: [thermal] sensor0 temp=76C fan_rpm=4472 throttle=off pid=1056
+2026-06-02T07:39:21Z kernel: [thermal] sensor1 temp=77C fan_rpm=4509 throttle=on pid=1057
+2026-06-03T08:46:34Z kernel: [thermal] sensor2 temp=78C fan_rpm=4546 throttle=off pid=1058
+2026-06-04T09:53:47Z kernel: [thermal] sensor3 temp=79C fan_rpm=4583 throttle=off pid=1059
+2026-06-05T00:00:00Z kernel: [thermal] sensor0 temp=80C fan_rpm=4620 throttle=on pid=1060
+2026-06-06T01:07:13Z kernel: [thermal] sensor1 temp=81C fan_rpm=4657 throttle=off pid=1061
+2026-06-07T02:14:26Z kernel: [thermal] sensor2 temp=82C fan_rpm=4694 throttle=off pid=1062
+2026-06-08T03:21:39Z kernel: [thermal] sensor3 temp=83C fan_rpm=4731 throttle=on pid=1063
+2026-06-09T04:28:52Z kernel: [thermal] sensor0 temp=84C fan_rpm=4768 throttle=off pid=1064
+2026-06-10T05:35:05Z kernel: [thermal] sensor1 temp=85C fan_rpm=4805 throttle=off pid=1065
+2026-06-11T06:42:18Z kernel: [thermal] sensor2 temp=86C fan_rpm=4842 throttle=on pid=1066
+2026-06-12T07:49:31Z kernel: [thermal] sensor3 temp=87C fan_rpm=4879 throttle=off pid=1067
+2026-06-13T08:56:44Z kernel: [thermal] sensor0 temp=88C fan_rpm=4916 throttle=off pid=1068
+2026-06-14T09:03:57Z kernel: [thermal] sensor1 temp=89C fan_rpm=4953 throttle=on pid=1069
+2026-06-15T00:10:10Z kernel: [thermal] sensor2 temp=90C fan_rpm=4990 throttle=off pid=1070
+2026-06-16T01:17:23Z kernel: [thermal] sensor3 temp=91C fan_rpm=5027 throttle=off pid=1071
+2026-06-17T02:24:36Z kernel: [thermal] sensor0 temp=92C fan_rpm=5064 throttle=on pid=1072
+2026-06-18T03:31:49Z kernel: [thermal] sensor1 temp=93C fan_rpm=5101 throttle=off pid=1073
+2026-06-19T04:38:02Z kernel: [thermal] sensor2 temp=94C fan_rpm=5138 throttle=off pid=1074
+2026-06-20T05:45:15Z kernel: [thermal] sensor3 temp=70C fan_rpm=5175 throttle=on pid=1075
+2026-06-21T06:52:28Z kernel: [thermal] sensor0 temp=71C fan_rpm=5212 throttle=off pid=1076
+2026-06-22T07:59:41Z kernel: [thermal] sensor1 temp=72C fan_rpm=5249 throttle=off pid=1077
+2026-06-23T08:06:54Z kernel: [thermal] sensor2 temp=73C fan_rpm=5286 throttle=on pid=1078
+2026-06-24T09:13:07Z kernel: [thermal] sensor3 temp=74C fan_rpm=5323 throttle=off pid=1079
+2026-06-25T00:20:20Z kernel: [thermal] sensor0 temp=75C fan_rpm=5360 throttle=off pid=1080
+2026-06-26T01:27:33Z kernel: [thermal] sensor1 temp=76C fan_rpm=5397 throttle=on pid=1081
+2026-06-27T02:34:46Z kernel: [thermal] sensor2 temp=77C fan_rpm=5434 throttle=off pid=1082
+2026-06-28T03:41:59Z kernel: [thermal] sensor3 temp=78C fan_rpm=5471 throttle=off pid=1083
+2026-06-01T04:48:12Z kernel: [thermal] sensor0 temp=79C fan_rpm=5508 throttle=on pid=1084
+2026-06-02T05:55:25Z kernel: [thermal] sensor1 temp=80C fan_rpm=5545 throttle=off pid=1085
+2026-06-03T06:02:38Z kernel: [thermal] sensor2 temp=81C fan_rpm=5582 throttle=off pid=1086
+2026-06-04T07:09:51Z kernel: [thermal] sensor3 temp=82C fan_rpm=5619 throttle=on pid=1087
+2026-06-05T08:16:04Z kernel: [thermal] sensor0 temp=83C fan_rpm=5656 throttle=off pid=1088
+2026-06-06T09:23:17Z kernel: [thermal] sensor1 temp=84C fan_rpm=5693 throttle=off pid=1089
+2026-06-07T00:30:30Z kernel: [thermal] sensor2 temp=85C fan_rpm=5730 throttle=on pid=1090
+2026-06-08T01:37:43Z kernel: [thermal] sensor3 temp=86C fan_rpm=5767 throttle=off pid=1091
+2026-06-09T02:44:56Z kernel: [thermal] sensor0 temp=87C fan_rpm=5804 throttle=off pid=1092
+2026-06-10T03:51:09Z kernel: [thermal] sensor1 temp=88C fan_rpm=5841 throttle=on pid=1093
+2026-06-11T04:58:22Z kernel: [thermal] sensor2 temp=89C fan_rpm=5878 throttle=off pid=1094
+2026-06-12T05:05:35Z kernel: [thermal] sensor3 temp=90C fan_rpm=5915 throttle=off pid=1095
+2026-06-13T06:12:48Z kernel: [thermal] sensor0 temp=91C fan_rpm=5952 throttle=on pid=1096
+2026-06-14T07:19:01Z kernel: [thermal] sensor1 temp=92C fan_rpm=5989 throttle=off pid=1097
+2026-06-15T08:26:14Z kernel: [thermal] sensor2 temp=93C fan_rpm=4226 throttle=off pid=1098
+2026-06-16T09:33:27Z kernel: [thermal] sensor3 temp=94C fan_rpm=4263 throttle=on pid=1099
+2026-06-17T00:40:40Z kernel: [thermal] sensor0 temp=70C fan_rpm=4300 throttle=off pid=1100
+2026-06-18T01:47:53Z kernel: [thermal] sensor1 temp=71C fan_rpm=4337 throttle=off pid=1101
+2026-06-19T02:54:06Z kernel: [thermal] sensor2 temp=72C fan_rpm=4374 throttle=on pid=1102
+2026-06-20T03:01:19Z kernel: [thermal] sensor3 temp=73C fan_rpm=4411 throttle=off pid=1103
+2026-06-21T04:08:32Z kernel: [thermal] sensor0 temp=74C fan_rpm=4448 throttle=off pid=1104
+2026-06-22T05:15:45Z kernel: [thermal] sensor1 temp=75C fan_rpm=4485 throttle=on pid=1105
+2026-06-23T06:22:58Z kernel: [thermal] sensor2 temp=76C fan_rpm=4522 throttle=off pid=1106
+2026-06-24T07:29:11Z kernel: [thermal] sensor3 temp=77C fan_rpm=4559 throttle=off pid=1107
+2026-06-25T08:36:24Z kernel: [thermal] sensor0 temp=78C fan_rpm=4596 throttle=on pid=1108
+2026-06-26T09:43:37Z kernel: [thermal] sensor1 temp=79C fan_rpm=4633 throttle=off pid=1109
+2026-06-27T00:50:50Z kernel: [thermal] sensor2 temp=80C fan_rpm=4670 throttle=off pid=1110
+2026-06-28T01:57:03Z kernel: [thermal] sensor3 temp=81C fan_rpm=4707 throttle=on pid=1111
+2026-06-01T02:04:16Z kernel: [thermal] sensor0 temp=82C fan_rpm=4744 throttle=off pid=1112
+2026-06-02T03:11:29Z kernel: [thermal] sensor1 temp=83C fan_rpm=4781 throttle=off pid=1113
+2026-06-03T04:18:42Z kernel: [thermal] sensor2 temp=84C fan_rpm=4818 throttle=on pid=1114
+2026-06-04T05:25:55Z kernel: [thermal] sensor3 temp=85C fan_rpm=4855 throttle=off pid=1115
+2026-06-05T06:32:08Z kernel: [thermal] sensor0 temp=86C fan_rpm=4892 throttle=off pid=1116
+2026-06-06T07:39:21Z kernel: [thermal] sensor1 temp=87C fan_rpm=4929 throttle=on pid=1117
+2026-06-07T08:46:34Z kernel: [thermal] sensor2 temp=88C fan_rpm=4966 throttle=off pid=1118
+2026-06-08T09:53:47Z kernel: [thermal] sensor3 temp=89C fan_rpm=5003 throttle=off pid=1119
+2026-06-09T00:00:00Z kernel: [thermal] sensor0 temp=90C fan_rpm=5040 throttle=on pid=1120
+2026-06-10T01:07:13Z kernel: [thermal] sensor1 temp=91C fan_rpm=5077 throttle=off pid=1121
+2026-06-11T02:14:26Z kernel: [thermal] sensor2 temp=92C fan_rpm=5114 throttle=off pid=1122
+2026-06-12T03:21:39Z kernel: [thermal] sensor3 temp=93C fan_rpm=5151 throttle=on pid=1123
+2026-06-13T04:28:52Z kernel: [thermal] sensor0 temp=94C fan_rpm=5188 throttle=off pid=1124
+2026-06-14T05:35:05Z kernel: [thermal] sensor1 temp=70C fan_rpm=5225 throttle=off pid=1125
+2026-06-15T06:42:18Z kernel: [thermal] sensor2 temp=71C fan_rpm=5262 throttle=on pid=1126
+2026-06-16T07:49:31Z kernel: [thermal] sensor3 temp=72C fan_rpm=5299 throttle=off pid=1127
+2026-06-17T08:56:44Z kernel: [thermal] sensor0 temp=73C fan_rpm=5336 throttle=off pid=1128
+2026-06-18T09:03:57Z kernel: [thermal] sensor1 temp=74C fan_rpm=5373 throttle=on pid=1129
+2026-06-19T00:10:10Z kernel: [thermal] sensor2 temp=75C fan_rpm=5410 throttle=off pid=1130
+2026-06-20T01:17:23Z kernel: [thermal] sensor3 temp=76C fan_rpm=5447 throttle=off pid=1131
+2026-06-21T02:24:36Z kernel: [thermal] sensor0 temp=77C fan_rpm=5484 throttle=on pid=1132
+2026-06-22T03:31:49Z kernel: [thermal] sensor1 temp=78C fan_rpm=5521 throttle=off pid=1133
+2026-06-23T04:38:02Z kernel: [thermal] sensor2 temp=79C fan_rpm=5558 throttle=off pid=1134
+2026-06-24T05:45:15Z kernel: [thermal] sensor3 temp=80C fan_rpm=5595 throttle=on pid=1135
+2026-06-25T06:52:28Z kernel: [thermal] sensor0 temp=81C fan_rpm=5632 throttle=off pid=1136
+2026-06-26T07:59:41Z kernel: [thermal] sensor1 temp=82C fan_rpm=5669 throttle=off pid=1137
+2026-06-27T08:06:54Z kernel: [thermal] sensor2 temp=83C fan_rpm=5706 throttle=on pid=1138
+2026-06-28T09:13:07Z kernel: [thermal] sensor3 temp=84C fan_rpm=5743 throttle=off pid=1139
+2026-06-01T00:20:20Z kernel: [thermal] sensor0 temp=85C fan_rpm=5780 throttle=off pid=1140
+2026-06-02T01:27:33Z kernel: [thermal] sensor1 temp=86C fan_rpm=5817 throttle=on pid=1141
+2026-06-03T02:34:46Z kernel: [thermal] sensor2 temp=87C fan_rpm=5854 throttle=off pid=1142
+2026-06-04T03:41:59Z kernel: [thermal] sensor3 temp=88C fan_rpm=5891 throttle=off pid=1143
+2026-06-05T04:48:12Z kernel: [thermal] sensor0 temp=89C fan_rpm=5928 throttle=on pid=1144
+2026-06-06T05:55:25Z kernel: [thermal] sensor1 temp=90C fan_rpm=5965 throttle=off pid=1145
+2026-06-07T06:02:38Z kernel: [thermal] sensor2 temp=91C fan_rpm=4202 throttle=off pid=1146
+2026-06-08T07:09:51Z kernel: [thermal] sensor3 temp=92C fan_rpm=4239 throttle=on pid=1147
+2026-06-09T08:16:04Z kernel: [thermal] sensor0 temp=93C fan_rpm=4276 throttle=off pid=1148
+2026-06-10T09:23:17Z kernel: [thermal] sensor1 temp=94C fan_rpm=4313 throttle=off pid=1149
+2026-06-11T00:30:30Z kernel: [thermal] sensor2 temp=70C fan_rpm=4350 throttle=on pid=1150
+2026-06-12T01:37:43Z kernel: [thermal] sensor3 temp=71C fan_rpm=4387 throttle=off pid=1151
+2026-06-13T02:44:56Z kernel: [thermal] sensor0 temp=72C fan_rpm=4424 throttle=off pid=1152
+2026-06-14T03:51:09Z kernel: [thermal] sensor1 temp=73C fan_rpm=4461 throttle=on pid=1153
+2026-06-15T04:58:22Z kernel: [thermal] sensor2 temp=74C fan_rpm=4498 throttle=off pid=1154
+2026-06-16T05:05:35Z kernel: [thermal] sensor3 temp=75C fan_rpm=4535 throttle=off pid=1155
+2026-06-17T06:12:48Z kernel: [thermal] sensor0 temp=76C fan_rpm=4572 throttle=on pid=1156
+2026-06-18T07:19:01Z kernel: [thermal] sensor1 temp=77C fan_rpm=4609 throttle=off pid=1157
+2026-06-19T08:26:14Z kernel: [thermal] sensor2 temp=78C fan_rpm=4646 throttle=off pid=1158
+2026-06-20T09:33:27Z kernel: [thermal] sensor3 temp=79C fan_rpm=4683 throttle=on pid=1159
+
+Is this a warranty replacement case?",device_support,Device support and warranty,False,Customer reports overheating and explicitly asks about warranty replacement after the logs.,Long sensor logs; request at end,assistant_proposed_for_review
+TKT-40579,2026-01-21T11:21:25Z,EMAIL,karim.bianchi@datastok.com,2,Unsubscribe,"Please remove me from your mailing list, I keep receiving newsletters after our contract ended.
+
+Kind regards,
+Milan Lindqvist
+People Operations, Hexon Media
+",other_correspondence,Other correspondence and no-action messages,False,Sender requests mailing-list removal. Route appropriately; this category does not mean discard.,Unsubscribe; action still required,assistant_proposed_for_review

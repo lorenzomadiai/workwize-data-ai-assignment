@@ -1,0 +1,7 @@
+{
+  "Setup": "## Run all tickets\n1. Connect a funded OpenAI credential.\n2. Click Execute workflow.\n3. Download CSV/JSON from Export files.\n\nDefault: all 640 tickets. No customer messages sent.",
+  "Data and units": "## Input\n- 640 tickets from tickets.csv, embedded here.\n- One record = one ticket, including email chains.\n- Keep original IDs, subjects and bodies.",
+  "Classification design": "## Classification\n- GPT-4o selects 1 of 15 categories.\n- Classify the main request; add a reason and review flag.\n- Reject missing IDs, duplicates and invalid results.",
+  "Preprocessing": "## Text cleanup\n- Clean formatting and repeated lines.\n- Keep useful email context.\n- Long text: keep start/end and flag for review.\n- Preserve the original text.",
+  "Execution and evaluation": "## Batches and checks\n- 32 API requests, 20 tickets each.\n- Combine results into one 640-ticket export.\n- Flag unclear cases for review.\n- Optional: calibration mode tests 40 tickets."
+}

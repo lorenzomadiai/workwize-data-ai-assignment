@@ -1,0 +1,5 @@
+﻿courier,total_shipments,measurable_deliveries,on_time,late,late_rate_pct,in_transit,cancelled,unusable_dates,mean_business_days_late_among_late,median_business_days_late_among_late,max_business_days_late,mean_calendar_days_late_among_late,total_business_days_late,business_days_late_per_measurable_delivery
+NordPost,159,133,133,0,0.0,9,9,8,,,,,0,0.0
+Parcelo,469,420,366,54,12.857142857142858,23,16,10,1.5185185185185186,1.0,6,1.8888888888888888,82,0.19523809523809524
+RoyalLink,248,227,213,14,6.167400881057269,5,8,8,1,1.0,1,1.4285714285714286,14,0.06167400881057269
+SwiftShip,354,323,267,56,17.3374613003096,10,16,5,1.0892857142857142,1.0,2,1.5178571428571428,61,0.18885448916408668
