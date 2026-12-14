@@ -45,4 +45,4 @@ Import `part3/workflow/n8n_workflow_Madiai.json`, select your OpenAI credential 
 
 SLA deadlines count Monday-Friday from the day after dispatch and expire at the end of the due date. No holiday calendar or timezone corrections are inferred. Reporting uses shipping month. June has 47 pending shipments, so completed-delivery rates do not describe all shipments. Classification coverage and structure were checked; independent human-labeled accuracy has not been established.
 
-The original assignment PDF is excluded because it contains an API credential. Temporary files, screenshots and local credentials are excluded. This repository is private.
+The original assignment PDF is excluded because it contains an API credential. Temporary files, screenshots and local credentials are excluded.
